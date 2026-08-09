@@ -1,49 +1,294 @@
 <!DOCTYPE html>
 <html>
+    <style>
 
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background: #f5f7fa;
+        color: #222;
+        line-height: 1.6;
+    }
+
+    /* Navigation Bar */
+
+    nav {
+        background: #111827;
+        padding: 18px;
+        text-align: center;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 18px;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: #38bdf8;
+    }
+
+    /* All Sections */
+
+    section {
+        padding: 80px 10%;
+        min-height: 400px;
+    }
+
+    /* Home */
+
+    #home {
+        background: #e0f2fe;
+        text-align: center;
+        padding-top: 120px;
+        padding-bottom: 120px;
+    }
+
+    #home h1 {
+        font-size: 50px;
+        color: #111827;
+        margin-bottom: 15px;
+    }
+
+    #home h2 {
+        font-size: 28px;
+        color: #0284c7;
+        margin-bottom: 20px;
+    }
+
+    #home p {
+        max-width: 750px;
+        margin: 10px auto;
+        font-size: 18px;
+    }
+
+    /* Buttons */
+
+    button {
+        padding: 12px 25px;
+        margin: 20px 8px;
+        border: none;
+        border-radius: 6px;
+        background: #0284c7;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #0369a1;
+    }
+
+    /* Section Headings */
+
+    section h2 {
+        text-align: center;
+        font-size: 35px;
+        margin-bottom: 30px;
+        color: #111827;
+    }
+
+    /* About */
+
+    #about {
+        background: white;
+        text-align: center;
+    }
+
+    #about p {
+        max-width: 800px;
+        margin: 15px auto;
+        font-size: 18px;
+    }
+
+    /* Skills */
+
+    .skills-container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .skill {
+        background: white;
+        padding: 20px 35px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        font-weight: bold;
+    }
+
+    .skill:hover {
+        transform: translateY(-5px);
+    }
+
+    /* Projects */
+
+    #projects {
+        background: #f1f5f9;
+        text-align: center;
+    }
+
+    #projects h3 {
+        margin-top: 25px;
+        color: #0284c7;
+        font-size: 24px;
+    }
+
+    #projects p {
+        max-width: 800px;
+        margin: 10px auto;
+        font-size: 17px;
+    }
+
+    /* Education */
+
+    #education {
+        background: white;
+        text-align: center;
+    }
+
+    #education h3 {
+        color: #0284c7;
+        margin-bottom: 10px;
+    }
+
+    /* Contact */
+
+    #contact {
+        background: #111827;
+        color: white;
+        text-align: center;
+    }
+
+    #contact h2 {
+        color: white;
+    }
+
+    #contact p {
+        margin: 10px;
+        font-size: 18px;
+    }
+
+    /* Mobile */
+
+    @media (max-width: 600px) {
+
+        nav a {
+            margin: 0 6px;
+            font-size: 14px;
+        }
+
+        #home h1 {
+            font-size: 35px;
+        }
+
+        #home h2 {
+            font-size: 22px;
+        }
+
+        section {
+            padding: 60px 5%;
+        }
+
+    }
+
+</style>
 <head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Santhosh Kumar - Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
 
-    <!-- Navigation Bar -->
-    <nav>
+<!-- Navigation Bar -->
+<nav>
 
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
 
-    </nav>
+</nav>
 
 
-    <!-- Home Section -->
-    <section id="home">
+<!-- Home Section -->
+<section id="home">
 
-        <h1>Hi, I'm Santhosh Kumar</h1>
+    <div class="home-container">
 
-        <h2>Aspiring Automation Test Engineer</h2>
+        <div class="home-image">
+    <img src="profile.jpg" alt="Santhosh Kumar"
+         style="width:150px !important; height:150px !important; object-fit:cover; border-radius:50%;">
+</div>
 
-        <p>
-            I am an Electronics and Communication Engineering graduate
-            with a strong interest in Software Testing and Automation Testing.
-        </p>
+        <div class="home-content">
 
-        <p>
-            I am currently learning Java, SQL, Manual Testing,
-            Selenium and Automation Testing.
-        </p>
+            <h1>Hi, I'm Santhosh Kumar</h1>
 
-        <button>Download Resume</button>
+            <h2>Aspiring Automation Test Engineer</h2>
 
-        <button>Contact Me</button>
+            <p>
+                I am an Electronics and Communication Engineering graduate
+                with a strong interest in Software Testing and Automation Testing.
+            </p>
 
-    </section>
-    <!-- About Section -->
+            <p>
+                I am currently learning Java, SQL, Manual Testing,
+                Selenium and Automation Testing.
+            </p>
+
+            <button>Download Resume</button>
+            <button>Contact Me</button>
+
+        </div>
+
+    </div>
+
+</section>
+    <img src="profile.jpg" alt="Santhosh Kumar"
+     style="width:120px; height:120px; object-fit:cover; border-radius:50%; margin-bottom:20px;">
+
+    <h1>Hi, I'm Santhosh Kumar</h1>
+
+    <h2>Aspiring Automation Test Engineer</h2>
+
+    <p>
+        I am an Electronics and Communication Engineering graduate
+        with a strong interest in Software Testing and Automation Testing.
+    </p>
+
+    <p>
+        I am currently learning Java, SQL, Manual Testing,
+        Selenium and Automation Testing.
+    </p>
+
+    <button>Download Resume</button>
+    <button>Contact Me</button>
+
+</section>
+
+
+<!-- About Section -->
 <section id="about">
 
     <h2>About Me</h2>
@@ -58,7 +303,14 @@
         Selenium and Automation Testing.
     </p>
 
+    <p>
+        My goal is to become a skilled Automation Test Engineer
+        and contribute to building reliable and high-quality software.
+    </p>
+
 </section>
+
+
 <!-- Skills Section -->
 <section id="skills">
 
@@ -66,18 +318,233 @@
 
     <div class="skills-container">
 
-        <div class="skill">Java</div>
-        <div class="skill">SQL</div>
-        <div class="skill">Manual Testing</div>
-        <div class="skill">Selenium</div>
-        <div class="skill">Automation Testing</div>
-        <div class="skill">HTML & CSS</div>
+        <div class="skill">
+    Java
+    <span>Programming Language</span>
+</div>
+
+<div class="skill">
+    SQL
+    <span>Database & Queries</span>
+</div>
+
+<div class="skill">
+    Manual Testing
+    <span>Test Cases & Bug Reporting</span>
+</div>
+
+<div class="skill">
+    Selenium
+    <span>Web Automation</span>
+</div>
+
+<div class="skill">
+    Automation Testing
+    <span>Test Automation</span>
+</div>
+
+<div class="skill">
+    HTML & CSS
+    <span>Web Development Basics</span>
+</div>
 
     </div>
 
 </section>
 
 
-</body>
+<!-- Projects Section -->
+<!-- Projects Section -->
+<section id="projects">
 
+    <h2>My Projects</h2>
+
+    <div class="projects-container">
+
+        <!-- Project 1 -->
+        <div class="project">
+
+            <h3>Advanced Fake Video Detector</h3>
+
+            <p>
+                An AI-based system designed to detect manipulated
+                and fake video content using deep learning techniques.
+            </p>
+
+            <p class="technologies">
+                <strong>Technologies:</strong>
+                Python, CNN, LSTM, Artificial Intelligence
+            </p>
+
+            <button>View Project</button>
+
+        </div>
+
+
+        <!-- Project 2 -->
+        <div class="project">
+
+            <h3>Automation Testing Practice</h3>
+
+            <p>
+                A collection of software testing practice programs
+                covering test cases, test scenarios and web automation.
+            </p>
+
+            <p class="technologies">
+                <strong>Technologies:</strong>
+                Java, Selenium, Manual Testing, SQL
+            </p>
+
+            <button>View Project</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Education Section -->
+
+<!-- Contact Section -->
+<!-- Education Section -->
+<section id="education">
+
+    <h2>Education</h2>
+
+    <div class="education-container">
+
+        <div class="education-card">
+
+            <div class="education-year">
+                2022 - 2026
+            </div>
+
+            <h3>Bachelor of Engineering</h3>
+
+            <h4>Electronics and Communication Engineering</h4>
+
+            <p>
+                Completed my undergraduate degree in Electronics and
+                Communication Engineering with an interest in software
+                testing, automation and emerging technologies.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Certifications Section -->
+<section id="certifications">
+
+    <h2>Certifications & Training</h2>
+
+    <div class="certifications-container">
+
+        <div class="certification-card">
+
+            <div class="certificate-icon">✓</div>
+
+            <h3>Automation Testing</h3>
+
+            <p>
+                Currently pursuing Automation Testing training with
+                focus on Java, Selenium, SQL and Manual Testing.
+            </p>
+
+            <span>In Progress</span>
+
+        </div>
+
+
+        <div class="certification-card">
+
+            <div class="certificate-icon">✓</div>
+
+            <h3>Java Programming</h3>
+
+            <p>
+                Practicing Java fundamentals including variables,
+                operators, conditions, loops, arrays and OOP concepts.
+            </p>
+
+            <span>Learning</span>
+
+        </div>
+
+
+        <div class="certification-card">
+
+            <div class="certificate-icon">✓</div>
+
+            <h3>Software Testing</h3>
+
+            <p>
+                Learning manual testing concepts including test cases,
+                test scenarios, defect reporting and testing processes.
+            </p>
+
+            <span>Learning</span>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Contact Section -->
+<!-- Contact Section -->
+<section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <p>
+        I am currently looking for opportunities as an
+        Automation Test Engineer.
+    </p>
+
+    <div class="contact-container">
+
+        <div class="contact-card">
+            <h3>Email</h3>
+            <p>
+                <a href="santhoshsk46.r@gmail.com">
+                    your-email@gmail.com
+                </a>
+            </p>
+        </div>
+
+        <div class="contact-card">
+            <h3>Phone</h3>
+            <p>
+                <a href="tel:+91XXXXXXXXXX">
+                    +91 XXXXX XXXXX
+                </a>
+            </p>
+        </div>
+
+        <div class="contact-card">
+            <h3>LinkedIn</h3>
+            <p>
+                <a href="https://www.linkedin.com/" target="_blank">
+                    View LinkedIn Profile
+                </a>
+            </p>
+        </div>
+
+        <div class="contact-card">
+            <h3>GitHub</h3>
+            <p>
+                <a href="https://github.com/" target="_blank">
+                    View GitHub Profile
+                </a>
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+</body>
 </html>
