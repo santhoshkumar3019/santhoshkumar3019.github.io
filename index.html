@@ -1,550 +1,397 @@
 <!DOCTYPE html>
-<html>
-    <style>
-
-    * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-        scroll-behavior: smooth;
-    }
-
-    body {
-        font-family: Arial, sans-serif;
-        background: #f5f7fa;
-        color: #222;
-        line-height: 1.6;
-    }
-
-    /* Navigation Bar */
-
-    nav {
-        background: #111827;
-        padding: 18px;
-        text-align: center;
-        position: sticky;
-        top: 0;
-        z-index: 1000;
-    }
-
-    nav a {
-        color: white;
-        text-decoration: none;
-        margin: 0 18px;
-        font-weight: bold;
-    }
-
-    nav a:hover {
-        color: #38bdf8;
-    }
-
-    /* All Sections */
-
-    section {
-        padding: 80px 10%;
-        min-height: 400px;
-    }
-
-    /* Home */
-
-    #home {
-        background: #e0f2fe;
-        text-align: center;
-        padding-top: 120px;
-        padding-bottom: 120px;
-    }
-
-    #home h1 {
-        font-size: 50px;
-        color: #111827;
-        margin-bottom: 15px;
-    }
-
-    #home h2 {
-        font-size: 28px;
-        color: #0284c7;
-        margin-bottom: 20px;
-    }
-
-    #home p {
-        max-width: 750px;
-        margin: 10px auto;
-        font-size: 18px;
-    }
-
-    /* Buttons */
-
-    button {
-        padding: 12px 25px;
-        margin: 20px 8px;
-        border: none;
-        border-radius: 6px;
-        background: #0284c7;
-        color: white;
-        font-size: 16px;
-        cursor: pointer;
-    }
-
-    button:hover {
-        background: #0369a1;
-    }
-
-    /* Section Headings */
-
-    section h2 {
-        text-align: center;
-        font-size: 35px;
-        margin-bottom: 30px;
-        color: #111827;
-    }
-
-    /* About */
-
-    #about {
-        background: white;
-        text-align: center;
-    }
-
-    #about p {
-        max-width: 800px;
-        margin: 15px auto;
-        font-size: 18px;
-    }
-
-    /* Skills */
-
-    .skills-container {
-        display: flex;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 20px;
-    }
-
-    .skill {
-        background: white;
-        padding: 20px 35px;
-        border-radius: 10px;
-        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-        font-weight: bold;
-    }
-
-    .skill:hover {
-        transform: translateY(-5px);
-    }
-
-    /* Projects */
-
-    #projects {
-        background: #f1f5f9;
-        text-align: center;
-    }
-
-    #projects h3 {
-        margin-top: 25px;
-        color: #0284c7;
-        font-size: 24px;
-    }
-
-    #projects p {
-        max-width: 800px;
-        margin: 10px auto;
-        font-size: 17px;
-    }
-
-    /* Education */
-
-    #education {
-        background: white;
-        text-align: center;
-    }
-
-    #education h3 {
-        color: #0284c7;
-        margin-bottom: 10px;
-    }
-
-    /* Contact */
-
-    #contact {
-        background: #111827;
-        color: white;
-        text-align: center;
-    }
-
-    #contact h2 {
-        color: white;
-    }
-
-    #contact p {
-        margin: 10px;
-        font-size: 18px;
-    }
-
-    /* Mobile */
-
-    @media (max-width: 600px) {
-
-        nav a {
-            margin: 0 6px;
-            font-size: 14px;
-        }
-
-        #home h1 {
-            font-size: 35px;
-        }
-
-        #home h2 {
-            font-size: 22px;
-        }
-
-        section {
-            padding: 60px 5%;
-        }
-
-    }
-
-</style>
+<html lang="en" data-theme="aurora">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Santhosh Kumar R | Automation Test Engineer</title>
+<meta name="description" content="Portfolio of Santhosh Kumar R, an Electronics and Communication Engineering graduate specialising in manual and automation testing with Java, Selenium and SQL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root,[data-theme="aurora"]{
+  --bg:#0a0f24; --glow1:rgba(110,231,249,.16); --glow2:rgba(167,139,250,.22); --glow3:rgba(244,114,182,.14);
+  --panel:rgba(255,255,255,.055); --edge:rgba(255,255,255,.12);
+  --text:#f1f4ff; --muted:#b3bbd6; --nav:rgba(10,15,36,.8);
+  --c1:#6ee7f9; --c2:#a78bfa; --c3:#f472b6; --btn-text:#0a0f24;
+}
+[data-theme="sunset"]{
+  --bg:#150a14; --glow1:rgba(255,154,60,.18); --glow2:rgba(255,77,109,.2); --glow3:rgba(193,60,255,.16);
+  --panel:rgba(255,255,255,.055); --edge:rgba(255,255,255,.12);
+  --text:#fff3f0; --muted:#d3b8be; --nav:rgba(21,10,20,.8);
+  --c1:#ffb347; --c2:#ff4d6d; --c3:#c13cff; --btn-text:#1a0a10;
+}
+[data-theme="emerald"]{
+  --bg:#06161a; --glow1:rgba(52,211,153,.18); --glow2:rgba(34,211,238,.18); --glow3:rgba(59,130,246,.18);
+  --panel:rgba(255,255,255,.055); --edge:rgba(255,255,255,.12);
+  --text:#effcf8; --muted:#a9c9c4; --nav:rgba(6,22,26,.8);
+  --c1:#4ade80; --c2:#22d3ee; --c3:#60a5fa; --btn-text:#04161a;
+}
+[data-theme="light"]{
+  --bg:#f6f7fc; --glow1:rgba(79,70,229,.10); --glow2:rgba(236,72,153,.09); --glow3:rgba(245,158,11,.10);
+  --panel:#ffffff; --edge:#e2e5f2;
+  --text:#14172e; --muted:#566080; --nav:rgba(246,247,252,.85);
+  --c1:#4f46e5; --c2:#ec4899; --c3:#f59e0b; --btn-text:#ffffff;
+}
+:root{
+  --grad:linear-gradient(100deg,var(--c1),var(--c2) 55%,var(--c3));
+  --display:"Sora","Trebuchet MS",sans-serif;
+  --body:"DM Sans","Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{
+  background:
+    radial-gradient(800px 520px at 88% -4%,var(--glow2),transparent 62%),
+    radial-gradient(700px 480px at -6% 28%,var(--glow1),transparent 62%),
+    radial-gradient(800px 520px at 100% 78%,var(--glow3),transparent 62%),
+    var(--bg);
+  background-attachment:fixed;
+  color:var(--text);font-family:var(--body);font-size:17px;line-height:1.7;
+  transition:background-color .4s,color .4s;
+}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--c1);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 26px}
+.gt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+/* Nav */
+header.top{position:sticky;top:0;z-index:30;background:var(--nav);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--edge)}
+nav{max-width:1060px;margin:0 auto;padding:14px 26px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-family:var(--display);font-weight:700;font-size:1.1rem;text-decoration:none}
+nav ul{display:flex;gap:4px;list-style:none;flex-wrap:wrap}
+nav ul a{display:block;padding:7px 14px;border-radius:99px;text-decoration:none;font-size:.93rem;font-weight:500;color:var(--muted);transition:background .2s,color .2s}
+nav ul a:hover{background:var(--panel);color:var(--text)}
 
-    <title>Santhosh Kumar - Portfolio</title>
+/* Hero */
+.hero{padding:84px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hi{font-weight:500;color:var(--c1);margin-bottom:6px;font-size:1.1rem}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(2.5rem,6vw,4.4rem);line-height:1.06;letter-spacing:-.025em}
+.role{font-family:var(--display);font-weight:600;font-size:clamp(1.15rem,2.3vw,1.6rem);margin:18px 0 16px;min-height:2.2em}
+.role .typed{border-right:3px solid var(--c2);padding-right:4px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{border-color:transparent}}
+.hero p.lead{max-width:500px;color:var(--muted)}
+.buttons{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 30px;border-radius:99px;text-decoration:none;font-weight:600;font-size:.98rem;transition:transform .2s,box-shadow .2s,background .2s}
+.btn.solid{background:var(--grad);color:var(--btn-text);box-shadow:0 12px 32px -10px var(--c2)}
+.btn.solid:hover{transform:translateY(-2px);box-shadow:0 16px 38px -10px var(--c2)}
+.btn.ghost{border:1.5px solid var(--edge);background:var(--panel)}
+.btn.ghost:hover{border-color:var(--c1)}
 
-    <link rel="stylesheet" href="style.css">
+.visual{position:relative;width:min(100%,340px);margin:0 auto;aspect-ratio:1}
+.ring{position:absolute;inset:-6px;border-radius:50%;background:conic-gradient(from 0deg,var(--c1),var(--c2),var(--c3),var(--c1));animation:spin 9s linear infinite;filter:blur(.3px)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:50%;border:7px solid var(--bg);background:var(--panel)}
+.badge{position:absolute;padding:8px 16px;border-radius:99px;background:var(--panel);border:1px solid var(--edge);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:.86rem;font-weight:600;box-shadow:0 14px 30px -14px rgba(0,0,0,.5);white-space:nowrap}
+.badge i{font-style:normal;color:var(--c1)}
+.b1{top:6%;left:-14%}.b2{bottom:16%;right:-12%}.b3{bottom:-4%;left:8%}
 
+/* Sections */
+section{padding:84px 0}
+.title{font-family:var(--display);font-weight:700;font-size:clamp(1.8rem,3.8vw,2.6rem);letter-spacing:-.015em;line-height:1.2}
+.title::after{content:"";display:block;width:72px;height:5px;border-radius:5px;background:var(--grad);margin:14px 0 18px}
+.sub{color:var(--muted);max-width:560px;margin-bottom:42px}
+.card{position:relative;background:var(--panel);border:1px solid var(--edge);border-radius:22px;padding:28px 30px;overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}
+.card::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--grad);opacity:.9}
+.card:hover{transform:translateY(-4px);border-color:var(--c2);box-shadow:0 22px 44px -22px var(--c2)}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:44px;align-items:start}
+.about-grid p{color:var(--muted)}
+.about-grid p+p{margin-top:14px}
+.stats{display:grid;gap:16px}
+.stat b{display:block;font-family:var(--display);font-size:1.5rem;line-height:1.35}
+.stat span{color:var(--muted);font-size:.95rem}
+
+/* Skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:22px}
+.skills h4{font-family:var(--display);font-size:1rem;font-weight:600;margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:6px 14px;border-radius:99px;font-size:.88rem;font-weight:500;border:1px solid transparent}
+.skills .card:nth-child(4n+1) .chips span{background:color-mix(in srgb,var(--c1) 16%,transparent);border-color:color-mix(in srgb,var(--c1) 45%,transparent)}
+.skills .card:nth-child(4n+2) .chips span{background:color-mix(in srgb,var(--c2) 16%,transparent);border-color:color-mix(in srgb,var(--c2) 45%,transparent)}
+.skills .card:nth-child(4n+3) .chips span{background:color-mix(in srgb,var(--c3) 16%,transparent);border-color:color-mix(in srgb,var(--c3) 45%,transparent)}
+.skills .card:nth-child(4n+4) .chips span{background:color-mix(in srgb,var(--c1) 16%,transparent);border-color:color-mix(in srgb,var(--c1) 45%,transparent)}
+
+/* Timeline */
+.timeline{position:relative;padding-left:36px;display:grid;gap:22px}
+.timeline::before{content:"";position:absolute;left:8px;top:12px;bottom:12px;width:3px;border-radius:3px;background:var(--grad)}
+.timeline .card::after{content:"";position:absolute;left:-36px;top:34px;width:19px;height:19px;border-radius:50%;background:var(--bg);border:5px solid var(--c2)}
+.timeline .card{overflow:visible}
+.row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.row h4,.ptitle{font-family:var(--display);font-size:1.08rem;font-weight:600;line-height:1.5}
+.when{color:var(--c1);font-size:.92rem;font-weight:600}
+.card p{color:var(--muted);margin-top:10px;font-size:.98rem}
+.tech{margin-top:14px;font-size:.9rem;color:var(--text)}
+.tech b{color:var(--c1);font-weight:600}
+
+/* Projects */
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:22px}
+.projects .card{display:flex;flex-direction:column}
+.projects .card .tech{margin-top:auto;padding-top:14px}
+.more{display:inline-block;margin-top:14px;font-weight:600;font-size:.93rem;text-decoration:none;color:var(--c2)}
+.more:hover{text-decoration:underline;text-underline-offset:5px}
+
+/* Education */
+.status{display:inline-block;margin-top:14px;padding:3px 13px;border-radius:99px;font-size:.8rem;font-weight:600;background:color-mix(in srgb,var(--c1) 16%,transparent);color:var(--c1);border:1px solid color-mix(in srgb,var(--c1) 40%,transparent)}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;margin-top:22px}
+h4.grp{font-family:var(--display);font-size:1.25rem;font-weight:700;margin-top:46px}
+
+/* Resume */
+.resume-card{display:flex;align-items:center;gap:30px;flex-wrap:wrap}
+.doc-icon{flex:0 0 auto;width:84px;height:104px;border-radius:14px;background:var(--grad);display:grid;place-items:center;color:var(--btn-text);font-family:var(--display);font-weight:800;font-size:1.15rem;box-shadow:0 16px 30px -14px var(--c2)}
+.resume-info{flex:1 1 280px}
+.resume-info h4{font-family:var(--display);font-size:1.35rem;font-weight:700}
+.resume-info p{margin-top:8px}
+.resume-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:20px}
+.resume-actions .btn{padding:12px 26px}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.contact-grid h4{font-family:var(--display);font-size:.95rem;font-weight:600;color:var(--c1);margin-bottom:6px}
+.contact-grid a{text-decoration:none;white-space:nowrap;font-size:1.05rem;font-weight:500}
+.contact-grid a:hover{text-decoration:underline;text-underline-offset:5px}
+
+footer.end{text-align:center;padding:30px 24px 90px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--edge)}
+
+/* Theme switcher */
+.themes{position:fixed;right:18px;bottom:18px;z-index:40;display:flex;gap:8px;padding:8px 10px;border-radius:99px;background:var(--nav);border:1px solid var(--edge);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 14px 30px -14px rgba(0,0,0,.5)}
+.themes button{width:24px;height:24px;border-radius:50%;border:2px solid var(--edge);cursor:pointer;transition:transform .2s}
+.themes button:hover{transform:scale(1.15)}
+.themes button[aria-pressed="true"]{border-color:var(--text);transform:scale(1.15)}
+.themes [data-set="aurora"]{background:linear-gradient(135deg,#6ee7f9,#a78bfa,#f472b6)}
+.themes [data-set="sunset"]{background:linear-gradient(135deg,#ffb347,#ff4d6d,#c13cff)}
+.themes [data-set="emerald"]{background:linear-gradient(135deg,#4ade80,#22d3ee,#60a5fa)}
+.themes [data-set="light"]{background:linear-gradient(135deg,#ffffff,#c7cdf2)}
+
+@media (max-width:820px){
+  .hero .wrap,.about-grid{grid-template-columns:1fr}
+  .hero{padding-top:48px}
+  .visual{width:min(78%,300px);margin-top:10px}
+  .b1{left:-8%}.b2{right:-8%}
+  nav{justify-content:center}
+  section{padding:60px 0}
+}
+@media (max-width:600px){
+  .contact-grid{grid-template-columns:1fr}
+  .contact-grid a{font-size:.98rem}
+  .card{padding:24px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .ring,.role .typed{animation:none}
+  *{transition:none!important}
+}
+</style>
 </head>
-
 <body>
 
-<!-- Navigation Bar -->
-<nav>
+<header class="top">
+  <nav aria-label="Main">
+    <a class="brand gt" href="#home">Santhosh Kumar R</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
 
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#education">Education</a>
-    <a href="#certifications">Certifications</a>
-    <a href="#contact">Contact</a>
-
-</nav>
-
-
-<!-- Home Section -->
-<section id="home">
-
-    <div class="home-container">
-
-        <div class="home-image">
-    <img src="profile.jpg" alt="Santhosh Kumar"
-         style="width:150px !important; height:150px !important; object-fit:cover; border-radius:50%;">
+<main>
+<div class="hero" id="home">
+  <div class="wrap">
+    <div>
+      <p class="hi">Hello, I'm</p>
+      <h1 class="gt">Santhosh Kumar R</h1>
+      <div class="role"><span id="typed" class="typed">Automation Test Engineer</span></div>
+      <p class="lead">An Electronics and Communication Engineering graduate who builds quality into software through careful manual testing, clear bug reports and Selenium automation.</p>
+      <div class="buttons">
+        <a class="btn solid" href="Santhosh_Kumar_Resume.pdf" download>Download resume</a>
+        <a class="btn ghost" href="#contact">Contact me</a>
+      </div>
+    </div>
+    <div class="visual">
+      <div class="ring"></div>
+      <img src="profile.jpg" alt="Portrait of Santhosh Kumar R">
+      <span class="badge b1"><i>●</i> Open to work</span>
+      <span class="badge b2">Java · Selenium</span>
+      <span class="badge b3">B.E. ECE · 7.8 CGPA</span>
+    </div>
+  </div>
 </div>
 
-        <div class="home-content">
-
-            <h1>Hi, I'm Santhosh Kumar</h1>
-
-            <h2>Aspiring Automation Test Engineer</h2>
-
-            <p>
-                I am an Electronics and Communication Engineering graduate
-                with a strong interest in Software Testing and Automation Testing.
-            </p>
-
-            <p>
-                I am currently learning Java, SQL, Manual Testing,
-                Selenium and Automation Testing.
-            </p>
-
-            <button>Download Resume</button>
-            <button>Contact Me</button>
-
-        </div>
-
-    </div>
-
-</section>
-    <img src="profile.jpg" alt="Santhosh Kumar"
-     style="width:120px; height:120px; object-fit:cover; border-radius:50%; margin-bottom:20px;">
-
-    <h1>Hi, I'm Santhosh Kumar</h1>
-
-    <h2>Aspiring Automation Test Engineer</h2>
-
-    <p>
-        I am an Electronics and Communication Engineering graduate
-        with a strong interest in Software Testing and Automation Testing.
-    </p>
-
-    <p>
-        I am currently learning Java, SQL, Manual Testing,
-        Selenium and Automation Testing.
-    </p>
-
-    <button>Download Resume</button>
-    <button>Contact Me</button>
-
-</section>
-
-
-<!-- About Section -->
 <section id="about">
-
-    <h2>About Me</h2>
-
-    <p>
-        I am an Electronics and Communication Engineering graduate
-        with a strong interest in Software Testing and Automation Testing.
-    </p>
-
-    <p>
-        I am currently learning Java, SQL, Manual Testing,
-        Selenium and Automation Testing.
-    </p>
-
-    <p>
-        My goal is to become a skilled Automation Test Engineer
-        and contribute to building reliable and high-quality software.
-    </p>
-
+  <div class="wrap">
+    <h3 class="title">About Me</h3>
+    <div class="about-grid">
+      <div>
+        <p>I graduated in Electronics and Communication Engineering from Saveetha Engineering College, Chennai, in 2026. What I enjoy most is making sure software works the way people expect it to, and that led me to software testing.</p>
+        <p>I have completed certification training in manual and automation testing, covering Java, MySQL and Selenium, and I hold an IBM certification in Java programming. I now work at Muviereck Technologies Private Limited. On real web applications I write test cases, report bugs with clear steps to reproduce, and check page performance.</p>
+        <p>My goal is to grow into a skilled Automation Test Engineer and help teams ship reliable, high-quality software.</p>
+      </div>
+      <div class="stats">
+        <div class="card stat"><b class="gt">B.E. ECE, 2026</b><span>Saveetha Engineering College</span></div>
+        <div class="card stat"><b class="gt">7.8 CGPA</b><span>Undergraduate degree</span></div>
+        <div class="card stat"><b class="gt">Chennai, India</b><span>Open to opportunities</span></div>
+      </div>
+    </div>
+  </div>
 </section>
 
-
-<!-- Skills Section -->
 <section id="skills">
-
-    <h2>My Skills</h2>
-
-    <div class="skills-container">
-
-        <div class="skill">
-    Java
-    <span>Programming Language</span>
-</div>
-
-<div class="skill">
-    SQL
-    <span>Database & Queries</span>
-</div>
-
-<div class="skill">
-    Manual Testing
-    <span>Test Cases & Bug Reporting</span>
-</div>
-
-<div class="skill">
-    Selenium
-    <span>Web Automation</span>
-</div>
-
-<div class="skill">
-    Automation Testing
-    <span>Test Automation</span>
-</div>
-
-<div class="skill">
-    HTML & CSS
-    <span>Web Development Basics</span>
-</div>
-
+  <div class="wrap">
+    <h3 class="title">Skills</h3>
+    <p class="sub">The tools and techniques I use to test software.</p>
+    <div class="skills">
+      <div class="card"><h4>Testing</h4><div class="chips"><span>Manual testing</span><span>Test case design</span><span>Test scenarios</span><span>Bug reporting</span><span>Regression testing</span></div></div>
+      <div class="card"><h4>Automation</h4><div class="chips"><span>Selenium WebDriver</span><span>Java</span><span>Locators</span><span>Web element handling</span></div></div>
+      <div class="card"><h4>Programming and Data</h4><div class="chips"><span>Java (OOP)</span><span>SQL</span><span>MySQL</span><span>Python (basics)</span></div></div>
+      <div class="card"><h4>Tools and Web</h4><div class="chips"><span>HTML and CSS</span><span>OWASP ZAP</span><span>PageSpeed Insights</span><span>Git and GitHub</span></div></div>
     </div>
-
+  </div>
 </section>
 
+<section id="experience">
+  <div class="wrap">
+    <h3 class="title">Experience</h3>
+    <p class="sub">Where I have practised testing on real software.</p>
+    <div class="timeline">
+      <article class="card">
+        <div class="row"><h4>Muviereck Technologies Private Limited</h4><span class="when">Present</span></div>
+        <p>Currently working here, putting my software testing and automation skills to use on real projects.</p>
+      </article>
+      <article class="card">
+        <div class="row"><h4>Software Testing Projects</h4><span class="when">2026</span></div>
+        <p>Hands-on testing of live web applications, including a seafarer hiring Employer Portal and a company website. I write test cases, log bugs with steps and expected results, report performance issues found through PageSpeed, and review automated security scan alerts.</p>
+        <p class="tech"><b>Tools:</b> Manual testing, test case documentation, bug tracking, OWASP ZAP, PageSpeed Insights</p>
+      </article>
+      <article class="card">
+        <div class="row"><h4>Intern, Global Techno Solutions</h4><span class="when">Internship</span></div>
+        <p>Worked with a software development and solutions company, gaining first-hand exposure to how software is built, reviewed and delivered in a professional team.</p>
+      </article>
+    </div>
+  </div>
+</section>
 
-<!-- Projects Section -->
-<!-- Projects Section -->
 <section id="projects">
-
-    <h2>My Projects</h2>
-
-    <div class="projects-container">
-
-        <!-- Project 1 -->
-        <div class="project">
-
-            <h3>Advanced Fake Video Detector</h3>
-
-            <p>
-                An AI-based system designed to detect manipulated
-                and fake video content using deep learning techniques.
-            </p>
-
-            <p class="technologies">
-                <strong>Technologies:</strong>
-                Python, CNN, LSTM, Artificial Intelligence
-            </p>
-
-            <button>View Project</button>
-
-        </div>
-
-
-        <!-- Project 2 -->
-        <div class="project">
-
-            <h3>Automation Testing Practice</h3>
-
-            <p>
-                A collection of software testing practice programs
-                covering test cases, test scenarios and web automation.
-            </p>
-
-            <p class="technologies">
-                <strong>Technologies:</strong>
-                Java, Selenium, Manual Testing, SQL
-            </p>
-
-            <button>View Project</button>
-
-        </div>
-
+  <div class="wrap">
+    <h3 class="title">Projects</h3>
+    <p class="sub">Things I have built and tested.</p>
+    <div class="projects">
+      <article class="card">
+        <h4 class="ptitle">Real-Time Fake Audio and Video Detection</h4>
+        <span class="when">2026 · Individual project</span>
+        <p>An AI-based system that detects manipulated audio and video content in real time using deep learning.</p>
+        <a class="more" href="https://github.com/santhoshkumar3019">View on GitHub</a>
+        <p class="tech"><b>Tech:</b> Python, CNN, LSTM, AI</p>
+      </article>
+      <article class="card">
+        <h4 class="ptitle">Automation Testing Practice</h4>
+        <span class="when">2026</span>
+        <p>A collection of practice programs covering test cases, test scenarios and web automation with Selenium.</p>
+        <a class="more" href="https://github.com/santhoshkumar3019">View on GitHub</a>
+        <p class="tech"><b>Tech:</b> Java, Selenium, Manual Testing, SQL</p>
+      </article>
+      <article class="card">
+        <h4 class="ptitle">Alcohol Sensor with Engine Locking System</h4>
+        <span class="when">Dec 2023 · Team of 3</span>
+        <p>An embedded safety system that detects alcohol in the driver's breath and locks the vehicle's engine to prevent drunk driving.</p>
+        <p class="tech"><b>Tech:</b> Embedded systems, sensors, microcontroller</p>
+      </article>
     </div>
-
+  </div>
 </section>
 
-
-<!-- Education Section -->
-
-<!-- Contact Section -->
-<!-- Education Section -->
 <section id="education">
-
-    <h2>Education</h2>
-
-    <div class="education-container">
-
-        <div class="education-card">
-
-            <div class="education-year">
-                2022 - 2026
-            </div>
-
-            <h3>Bachelor of Engineering</h3>
-
-            <h4>Electronics and Communication Engineering</h4>
-
-            <p>
-                Completed my undergraduate degree in Electronics and
-                Communication Engineering with an interest in software
-                testing, automation and emerging technologies.
-            </p>
-
-        </div>
-
+  <div class="wrap">
+    <h3 class="title">Education</h3>
+    <p class="sub">My degree and completed certifications.</p>
+    <article class="card">
+      <div class="row"><h4>Bachelor of Engineering, Electronics and Communication Engineering</h4><span class="when">2022 – 2026</span></div>
+      <p>Saveetha Engineering College, Chennai. Graduated with a CGPA of 7.8, with a growing interest in software testing, automation and emerging technologies.</p>
+    </article>
+    <h4 class="grp">Certifications and Training</h4>
+    <div class="certs">
+      <div class="card"><h4 class="ptitle">Automation Testing</h4><p>Training in Java, Selenium and SQL, with a focus on building automated test suites.</p><span class="status">Completed</span></div>
+      <div class="card"><h4 class="ptitle">Manual Testing</h4><p>Test cases, test scenarios, defect reporting and the software testing life cycle.</p><span class="status">Completed</span></div>
+      <div class="card"><h4 class="ptitle">Java Programming, IBM</h4><p>Earned an IBM certification in Java programming, covering variables, operators, conditions, loops, arrays and object-oriented programming.</p><span class="status">Certified</span></div>
     </div>
-
+  </div>
 </section>
-<!-- Certifications Section -->
-<section id="certifications">
 
-    <h2>Certifications & Training</h2>
-
-    <div class="certifications-container">
-
-        <div class="certification-card">
-
-            <div class="certificate-icon">✓</div>
-
-            <h3>Automation Testing</h3>
-
-            <p>
-                Currently pursuing Automation Testing training with
-                focus on Java, Selenium, SQL and Manual Testing.
-            </p>
-
-            <span>In Progress</span>
-
+<section id="resume">
+  <div class="wrap">
+    <h3 class="title">Resume</h3>
+    <p class="sub">My software testing resume, ready to download as a PDF.</p>
+    <div class="card resume-card">
+      <div class="doc-icon" aria-hidden="true">PDF</div>
+      <div class="resume-info">
+        <h4>Santhosh Kumar R, Tester Resume</h4>
+        <p>Covers manual and automation testing, Selenium WebDriver, TestNG, Jira, my projects, internship and education.</p>
+        <div class="resume-actions">
+          <a class="btn solid" href="Santhosh_Kumar_Resume.pdf" download="Santhosh_Kumar_Resume.pdf">Download resume</a>
+          <a class="btn ghost" href="Santhosh_Kumar_Resume.pdf" target="_blank" rel="noopener">View in new tab</a>
         </div>
-
-
-        <div class="certification-card">
-
-            <div class="certificate-icon">✓</div>
-
-            <h3>Java Programming</h3>
-
-            <p>
-                Practicing Java fundamentals including variables,
-                operators, conditions, loops, arrays and OOP concepts.
-            </p>
-
-            <span>Learning</span>
-
-        </div>
-
-
-        <div class="certification-card">
-
-            <div class="certificate-icon">✓</div>
-
-            <h3>Software Testing</h3>
-
-            <p>
-                Learning manual testing concepts including test cases,
-                test scenarios, defect reporting and testing processes.
-            </p>
-
-            <span>Learning</span>
-
-        </div>
-
+      </div>
     </div>
-
+  </div>
 </section>
-<!-- Contact Section -->
-<!-- Contact Section -->
+
 <section id="contact">
-
-    <h2>Contact Me</h2>
-
-    <p>
-        I am currently looking for opportunities as an
-        Automation Test Engineer.
-    </p>
-
-    <div class="contact-container">
-
-        <div class="contact-card">
-            <h3>Email</h3>
-            <p>
-                <a href="santhoshsk46.r@gmail.com">
-                    your-email@gmail.com
-                </a>
-            </p>
-        </div>
-
-        <div class="contact-card">
-            <h3>Phone</h3>
-            <p>
-                <a href="tel:+91XXXXXXXXXX">
-                    +91 XXXXX XXXXX
-                </a>
-            </p>
-        </div>
-
-        <div class="contact-card">
-            <h3>LinkedIn</h3>
-            <p>
-                <a href="https://www.linkedin.com/" target="_blank">
-                    View LinkedIn Profile
-                </a>
-            </p>
-        </div>
-
-        <div class="contact-card">
-            <h3>GitHub</h3>
-            <p>
-                <a href="https://github.com/" target="_blank">
-                    View GitHub Profile
-                </a>
-            </p>
-        </div>
-
+  <div class="wrap">
+    <h3 class="title">Contact Me</h3>
+    <p class="sub">I am looking for opportunities as a Software Tester or Automation Test Engineer. Write to me and I will reply promptly.</p>
+    <div class="contact-grid">
+      <div class="card"><h4>Email</h4><a href="mailto:santhoshsk46.r@gmail.com">santhoshsk46.r@gmail.com</a></div>
+      <div class="card"><h4>Phone</h4><a href="tel:+919025214345">+91 90252 14345</a></div>
+      <div class="card"><h4>LinkedIn</h4><a href="https://www.linkedin.com/in/santhosh-kumar-r-400836290/" target="_blank" rel="noopener">View LinkedIn profile</a></div>
+      <div class="card"><h4>GitHub</h4><a href="https://github.com/santhoshkumar3019" target="_blank" rel="noopener">github.com/santhoshkumar3019</a></div>
     </div>
-
+  </div>
 </section>
+</main>
 
+<footer class="end">&copy; 2026 Santhosh Kumar R · Chennai, India</footer>
+
+<div class="themes" role="group" aria-label="Colour theme">
+  <button type="button" data-set="aurora" aria-label="Aurora theme" aria-pressed="true"></button>
+  <button type="button" data-set="sunset" aria-label="Sunset theme" aria-pressed="false"></button>
+  <button type="button" data-set="emerald" aria-label="Emerald theme" aria-pressed="false"></button>
+  <button type="button" data-set="light" aria-label="Light theme" aria-pressed="false"></button>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement, btns=document.querySelectorAll('.themes button');
+  function setTheme(t){
+    root.setAttribute('data-theme',t);
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===t?'true':'false');});
+  }
+  try{var saved=localStorage.getItem('portfolio-theme'); if(saved) setTheme(saved);}catch(e){}
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    setTheme(b.dataset.set);
+    try{localStorage.setItem('portfolio-theme',b.dataset.set);}catch(e){}
+  });});
+
+  var el=document.getElementById('typed');
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var roles=['Automation Test Engineer','Manual Testing and Bug Reporting','Selenium and Java Automation','SQL and Web Testing'];
+  var r=0,c=0,del=false;
+  function tick(){
+    var word=roles[r];
+    el.textContent=word.substring(0,c);
+    if(!del&&c<word.length){c++;setTimeout(tick,70);}
+    else if(!del){del=true;setTimeout(tick,1800);}
+    else if(c>0){c--;setTimeout(tick,35);}
+    else{del=false;r=(r+1)%roles.length;setTimeout(tick,300);}
+  }
+  c=0;tick();
+})();
+</script>
 </body>
 </html>
